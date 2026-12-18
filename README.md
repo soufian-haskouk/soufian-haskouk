@@ -73,7 +73,7 @@ I'm a Master's student in **Computer Science (Master SIDI)** specializing in **A
 ---
 
 ### 💊 SmartDwa — Moroccan Darija Medical Chatbot
-**Tech Stack:** `FastAPI` `Docker` `RAG Architecture` `Local NLP`  
+**Tech Stack:** `FastAPI` `NLP` `LLMs` `Ollama` `Docker` `RAG ` `Local NLP`  
 **Key Features:** Pharmacy over-the-counter guidance chatbot operating with local language models and RAG pipeline.
 
 ---
