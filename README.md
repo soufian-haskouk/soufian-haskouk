@@ -90,7 +90,7 @@ I'm a Master's student in **Computer Science (Master SIDI)** specializing in **A
 
 | 🎓 **Degree / Program** | 📅 **Period** | 🏢 **Institution** |
 |:---:|:---:|:---:|
-| 🎓 Master SIDI (BI&AI & Data ) | 2025 - Present | **University Mohammed V** |
+| 🎓 Master SIDI (BI&AI & Data & IMAGES ) | 2025 - Present | **University MOULAY ISMAIL* |
 | 🏆 BDIF AI Engineer Scholar | 2026 | **Bechem Network & DataCamp** |
 | 💻 Bachelor in Software Engineering | 2021 - 2024 | **Faculty of Sciences** |
 
